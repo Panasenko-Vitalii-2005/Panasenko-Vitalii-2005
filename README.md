@@ -63,6 +63,8 @@ A collaborative full-stack web application for creating and sharing personal sto
 
 ## Connect
 
+- [LinkedIn](https://www.linkedin.com/in/panasenko-vitalii)
+- [Email](mailto:panasenko14102005@gmail.com)
 - [GitHub](https://github.com/Panasenko-Vitalii-2005)
 
 Thanks for visiting my profile!
